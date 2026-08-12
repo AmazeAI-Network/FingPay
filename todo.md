@@ -1,0 +1,44 @@
+# FingPay Website Implementation Checklist
+
+- [x] Copy the supplied FingPay logo into the managed web asset directory and reference its lifecycle-safe URL.
+- [x] Replace generated logo references in the header, footer, favicon, and any compact brand placements.
+- [x] Fix any TypeScript or JSX syntax issues in the landing page components.
+- [x] Verify all anchor links and CTA interactions remain usable as a static landing page.
+- [x] Check desktop and mobile rendering in the project preview.
+- [x] Add supplied touchless scanner imagery to managed web assets.
+- [x] Add interactive transaction demonstration with scanner placement, scan progress, success state, and reset flow.
+- [x] Add Product, Company, Resources, Privacy Policy, and Terms of Service pages with navigation.
+- [x] Add expanded business, market, competition, traction, and B2B2C content from pasted_content_2.txt.
+- [x] Remove authentication affordances, pricing, developer links, social icons, requested CTAs, and “All rights reserved” copy.
+- [x] Verify all new routes and responsive layouts.
+- [ ] Save the final project checkpoint and deliver the project version.
+- [x] Inspect the provided reference site and document its page structure, spacing, typography, colors, imagery, and interaction patterns.
+- [x] Revise FingPay’s active pages to follow the reference site’s visual system while preserving the supplied logo and scanner demo.
+- [x] Verify reference-inspired desktop/mobile rendering and key route interactions before saving the revised checkpoint.
+- [x] Remove demo-request links, buttons, and form affordances from the landing page.
+- [x] Add sticky navigation with a smooth scroll progress indicator.
+- [x] Add engaging hover and focus micro-interactions to asymmetric platform cards.
+- [x] Add detailed terminal scanning animation with sound feedback and reduced-motion handling.
+- [x] Verify interaction states, responsive layouts, and production build before checkpointing.
+- [x] Remove the duplicate “Demo terminal 01” block from the transaction-demo page.
+- [x] Show a dynamic payment-success receipt after the scan animation completes.
+- [x] Add a subtle approval celebration effect with reduced-motion support.
+- [x] Verify the revised transaction flow and save a new checkpoint.
+- [x] Replace the current FingPay logo asset with the newly supplied logo image.
+- [x] Add a footer copy-to-clipboard icon beside the email with success tooltip feedback.
+- [x] Verify the logo, clipboard interaction, responsive footer, and production build before checkpointing.
+- [x] Confirm the supplied FingPay logo remains applied in the shared header after the visual-editor edit attempt.
+- [x] Manually enlarge the landing-page ticker band and typography to satisfy the 2x visual-edit request.
+- [x] Verify the recovered visual edits on desktop and full-page landing render.
+- [x] Tune ticker animation speed and cadence for mobile readability.
+- [x] Add hover, focus, and touch-friendly pause behavior to the scrolling ticker.
+- [x] Verify reduced-motion behavior, responsive rendering, and production build before checkpointing.
+- [x] Add an intermediate 38-second ticker cadence for tablet-sized screens.
+- [x] Verify the ticker at the tablet breakpoint after the responsive speed adjustment.
+- [x] Add tablet-specific ticker item spacing independent from the mobile spacing.
+- [x] Add automated viewport checks for desktop, tablet, and mobile ticker behavior.
+- [x] Run the new checks, verify the build, and save a checkpoint.
+- [x] Fine-tune ticker typography size, weight, tracking, and line-height specifically for tablet screens.
+- [x] Ensure every project font source uses WOFF2 with robust system fallbacks and no runtime Google Fonts dependency.
+- [x] Add Playwright visual regression snapshots for the ticker across desktop, tablet, and mobile viewports.
+- [x] Run typography, font, viewport, TypeScript, build, and visual-regression checks before saving a checkpoint.
